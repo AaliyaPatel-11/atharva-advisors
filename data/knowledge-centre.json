@@ -1,0 +1,74 @@
+[
+  {
+    "id": "trest1-mxe7ljdt",
+    "title": "Trest1",
+    "category": "Indirect tax",
+    "tag": "Tax Alert",
+    "author": "Atharva Advisory Practice",
+    "publishedAt": "2026-12-08",
+    "readTime": "2 min read",
+    "image": "/images/gst-analytics.jpg",
+    "summary": "test1 summary",
+    "content": "body"
+  },
+  {
+    "id": "dt-cross-border-structuring-2026",
+    "title": "Navigating Cross-Border Holding Structures & Reverse Flip Tax Considerations",
+    "category": "Direct tax",
+    "tag": "Thought Leadership",
+    "author": "Direct Tax Practice",
+    "publishedAt": "2026-11-18",
+    "readTime": "6 min read",
+    "image": "/images/global-strategy.jpg",
+    "summary": "Key direct tax, valuation, and FEMA checkpoints for high-growth groups evaluating inbound restructurings, capital gains neutrality, and long-term IP alignment.",
+    "content": "Cross-border corporate restructurings require simultaneous alignment across domestic income-tax provisions, bilateral treaty frameworks, and exchange control regulations.\n\nBefore executing a reverse flip or cross-border merger, promoters and boards should model capital gains implications at both entity and shareholder levels, examine Permanent Establishment triggers during transition periods, and validate transfer pricing benchmarks for intra-group IP licensing.\n\nA disciplined pre-transaction tax blueprint ensures that operational agility does not create unintended tax leakage or prolonged scrutiny."
+  },
+  {
+    "id": "cit-moowr-supply-chain-2026",
+    "title": "Unlocking Working Capital Efficiency with MOOWR & Bonded Manufacturing",
+    "category": "Customs and International Trade Advisory",
+    "tag": "Thought Leadership",
+    "author": "Customs & Trade Practice",
+    "publishedAt": "2026-11-12",
+    "readTime": "6 min read",
+    "image": "/images/customs-harbor.jpg",
+    "summary": "How manufacturers importing capital goods and raw materials can defer customs duties and improve liquidity through the Manufacturing and Other Operations in Warehouse Regulations.",
+    "content": "Under the MOOWR framework, businesses importing capital equipment and inputs for manufacturing can defer basic customs duty and IGST without export obligation thresholds.\n\nDuty liability on imported inputs used in exported finished goods is remitted entirely, while domestic clearances benefit from deferred cash outflow until removal. Careful SOP design, digital inventory tracking, and periodic compliance reviews keep the bonded facility seamlessly compliant."
+  },
+  {
+    "id": "dt-transfer-pricing-svb-alignment",
+    "title": "Bridging Transfer Pricing & Customs Valuation in Related-Party Imports",
+    "category": "Direct tax",
+    "tag": "Tax Alert",
+    "author": "International Tax & TP Desk",
+    "publishedAt": "2026-10-29",
+    "readTime": "5 min read",
+    "image": "/images/tax-planning.jpg",
+    "summary": "Why multinational groups must harmonise arm's length pricing benchmarks with Special Valuation Branch (SVB) filings to prevent contradictory tax adjustments.",
+    "content": "Multinational enterprises frequently face competing pressures: direct tax authorities scrutinise import prices to prevent excessive deductions, while customs authorities examine the same transactions for potential undervaluation.\n\nMaintaining contemporaneous documentation that reconciles year-end transfer pricing adjustments with customs declarations—alongside proactive SVB representation—significantly reduces double-adjustment exposure and audit friction."
+  },
+  {
+    "id": "it-gst-itc-reconciliation-9c",
+    "title": "GSTR-9 & 9C Readiness: Closing ITC Gaps Between Books and GSTR-2B",
+    "category": "Indirect tax",
+    "tag": "Tax Alert",
+    "author": "GST Compliance Desk",
+    "publishedAt": "2026-10-14",
+    "readTime": "4 min read",
+    "image": "/images/city-globe.jpg",
+    "summary": "A structured year-end checklist for reconciling Input Tax Credit registers, identifying blocked credits, and documenting statutory reversals before annual filings.",
+    "content": "Annual GST reconciliations are no longer purely clerical exercises; automated departmental scrutiny flags mismatches between GSTR-2B, GSTR-3B, and audited financial statements immediately.\n\nBusinesses should institute quarterly three-way reconciliations, verify supplier compliance and Rule 37/37A reversals, and maintain an audit-ready trail for credit re-availments and inverted duty refund claims."
+  },
+  {
+    "id": "cit-fta-rules-of-origin-compliance",
+    "title": "Free Trade Agreements & CAROTAR Compliance: Safeguarding Preferential Duty Claims",
+    "category": "Customs and International Trade Advisory",
+    "tag": "Regulatory Update",
+    "author": "International Trade Desk",
+    "publishedAt": "2026-10-03",
+    "readTime": "5 min read",
+    "image": "/images/customs-sea.jpg",
+    "summary": "Best practices for importers claiming preferential tariff benefits under FTAs—ensuring origin verification readiness and supplier documentation integrity.",
+    "content": "Claiming preferential duty rates under India's Free Trade Agreements requires more than presenting a Certificate of Origin. Importers bear statutory responsibility to verify value-addition norms, regional value content, and direct consignment rules.\n\nBuilding a structured origin-verification dossier with overseas suppliers prior to shipment protects against post-clearance duty demands and interest penalties."
+  }
+]
