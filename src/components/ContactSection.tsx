@@ -17,7 +17,7 @@ export function ContactSection() {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden bg-[#162134] py-20 sm:py-24 text-white">
+    <section id="contact" className="relative overflow-hidden bg-[#04185A] py-20 sm:py-24 text-white">
       <img
         src="/images/city-globe.jpg"
         alt="Global Business Hubs"
@@ -25,14 +25,14 @@ export function ContactSection() {
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 bg-gradient-to-br from-[#162134]/95 via-[#162134]/90 to-[#342F59]/90"
+        className="absolute inset-0 bg-gradient-to-br from-[#04185A]/95 via-[#04185A]/90 to-[#006AA2]/90"
       />
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 items-start">
           {/* Left Contact Info */}
           <div className="lg:col-span-5 space-y-6">
-            <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#B99665]">
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#0098BB]">
               Get In Touch
             </p>
             <h2 className="font-serif-display text-3xl sm:text-5xl font-semibold leading-tight">
@@ -45,12 +45,12 @@ export function ContactSection() {
 
             <div className="space-y-4 pt-2">
               <div className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm">
-                <Mail className="h-5 w-5 text-[#B99665] mt-0.5 shrink-0" />
+                <Mail className="h-5 w-5 text-[#0098BB] mt-0.5 shrink-0" />
                 <div>
-                  <div className="text-xs uppercase tracking-wider text-[#B3B5B4]">Email (Dummy)</div>
+                  <div className="text-xs uppercase tracking-wider text-[#B3B5B4]">Email</div>
                   <a
                     href={`mailto:${siteConfig.contact.email}`}
-                    className="text-sm font-semibold text-white hover:text-[#B99665]"
+                    className="text-sm font-semibold text-white hover:text-[#0098BB]"
                   >
                     {siteConfig.contact.email}
                   </a>
@@ -58,11 +58,11 @@ export function ContactSection() {
               </div>
 
               <div className="flex items-start gap-3.5 rounded-2xl border border-white/10 bg-white/5 p-4 backdrop-blur-sm">
-                <Phone className="h-5 w-5 text-[#B99665] mt-0.5 shrink-0" />
+                <Phone className="h-5 w-5 text-[#0098BB] mt-0.5 shrink-0" />
                 <div>
-                  <div className="text-xs uppercase tracking-wider text-[#B3B5B4]">Telephone (Dummy)</div>
+                  <div className="text-xs uppercase tracking-wider text-[#B3B5B4]">Mobile</div>
                   <div className="text-sm font-semibold text-white">
-                    {siteConfig.contact.phone} / {siteConfig.contact.secondaryPhone}
+                    {siteConfig.contact.phone}
                   </div>
                 </div>
               </div>
@@ -74,10 +74,10 @@ export function ContactSection() {
                   key={office.city}
                   className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] p-3.5"
                 >
-                  <MapPin className="h-4 w-4 text-[#B99665] mt-0.5 shrink-0" />
+                  <MapPin className="h-4 w-4 text-[#0098BB] mt-0.5 shrink-0" />
                   <div>
                     <div className="text-xs font-bold text-white">
-                      {office.city} — <span className="text-[#B99665]">{office.label}</span>
+                      {office.city} — <span className="text-[#0098BB]">{office.label}</span>
                     </div>
                     <div className="mt-0.5 text-xs text-[#B3B5B4]">{office.address}</div>
                   </div>
@@ -88,16 +88,16 @@ export function ContactSection() {
 
           {/* Right Inquiry Form */}
           <div className="lg:col-span-7">
-            <div className="rounded-3xl border border-white/15 bg-white p-6 sm:p-10 text-[#162134] shadow-2xl">
+            <div className="rounded-3xl border border-white/15 bg-white p-6 sm:p-10 text-[#04185A] shadow-2xl">
               {submitted ? (
                 <div className="py-12 text-center space-y-4">
                   <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-emerald-100 text-emerald-700">
                     <CheckCircle2 className="h-7 w-7" />
                   </div>
-                  <h3 className="font-serif-display text-3xl font-semibold text-[#162134]">
+                  <h3 className="font-serif-display text-3xl font-semibold text-[#04185A]">
                     Inquiry Received
                   </h3>
-                  <p className="mx-auto max-w-md text-sm text-[#162134]/75">
+                  <p className="mx-auto max-w-md text-sm text-[#04185A]/75">
                     Thank you, <span className="font-semibold">{name}</span>. Your consultation
                     request regarding <span className="font-semibold">{service}</span> has been
                     logged (demo form).
@@ -110,7 +110,7 @@ export function ContactSection() {
                       setEmail("");
                       setMessage("");
                     }}
-                    className="mt-4 rounded-full bg-[#162134] px-6 py-2.5 text-xs font-semibold text-white hover:bg-[#B99665]"
+                    className="mt-4 rounded-full bg-[#04185A] px-6 py-2.5 text-xs font-semibold text-white hover:bg-[#0098BB]"
                   >
                     Send Another Inquiry
                   </button>
@@ -118,17 +118,17 @@ export function ContactSection() {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
                   <div>
-                    <h3 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#162134]">
+                    <h3 className="font-serif-display text-2xl sm:text-3xl font-semibold text-[#04185A]">
                       Request an Advisory Consultation
                     </h3>
-                    <p className="mt-1 text-sm text-[#162134]/65">
+                    <p className="mt-1 text-sm text-[#04185A]/65">
                       Share your focus area and our practice specialists will connect with you.
                     </p>
                   </div>
 
                   <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                     <div>
-                      <label className="block text-xs font-semibold uppercase tracking-wider text-[#162134]">
+                      <label className="block text-xs font-semibold uppercase tracking-wider text-[#04185A]">
                         Full Name *
                       </label>
                       <input
@@ -137,11 +137,11 @@ export function ContactSection() {
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Your name"
-                        className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#B99665] focus:bg-white"
+                        className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0098BB] focus:bg-white"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold uppercase tracking-wider text-[#162134]">
+                      <label className="block text-xs font-semibold uppercase tracking-wider text-[#04185A]">
                         Work Email *
                       </label>
                       <input
@@ -150,19 +150,19 @@ export function ContactSection() {
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="you@company.com"
-                        className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#B99665] focus:bg-white"
+                        className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0098BB] focus:bg-white"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold uppercase tracking-wider text-[#162134]">
+                    <label className="block text-xs font-semibold uppercase tracking-wider text-[#04185A]">
                       Service Area
                     </label>
                     <select
                       value={service}
                       onChange={(e) => setService(e.target.value)}
-                      className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#B99665] focus:bg-white"
+                      className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0098BB] focus:bg-white"
                     >
                       <option>Direct Tax & Regulatory</option>
                       <option>Goods and Services Tax (GST)</option>
@@ -172,7 +172,7 @@ export function ContactSection() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold uppercase tracking-wider text-[#162134]">
+                    <label className="block text-xs font-semibold uppercase tracking-wider text-[#04185A]">
                       How Can We Assist? *
                     </label>
                     <textarea
@@ -181,13 +181,13 @@ export function ContactSection() {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Briefly describe your transaction, regulatory question, or advisory need..."
-                      className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#B99665] focus:bg-white"
+                      className="mt-1.5 w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-3 text-sm outline-none transition-colors focus:border-[#0098BB] focus:bg-white"
                     />
                   </div>
 
                   <button
                     type="submit"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#162134] py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#B99665] hover:shadow-lg"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#04185A] py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#0098BB] hover:shadow-lg"
                   >
                     <Send className="h-4 w-4" />
                     <span>Submit Inquiry</span>

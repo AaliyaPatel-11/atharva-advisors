@@ -9,11 +9,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        navy: "#162134",
-        gold: "#B99665",
+        navy: "#04185A",
+        teal: "#0098BB",
+        ocean: "#006AA2",
         "light-grey": "#F3F5F4",
         "brand-grey": "#B3B5B4",
-        "deep-purple": "#342F59",
       },
     },
   },

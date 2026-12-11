@@ -20,7 +20,7 @@ import type { KnowledgeArticle, KnowledgeCategory } from "@/lib/knowledge";
 const CATEGORY_OPTIONS: KnowledgeCategory[] = [
   "Direct tax",
   "Indirect tax",
-  "Customs and International Trade Advisory",
+  "Customs and International Trade",
 ];
 
 const TAG_OPTIONS = [
@@ -245,7 +245,7 @@ export function AdminPortal() {
   return (
     <div className="min-h-screen bg-[#F3F5F4]">
       {/* Dedicated Private Admin Header (separate from main public site) */}
-      <header className="sticky top-0 z-40 border-b border-[#B3B5B4]/30 bg-[#162134] text-white">
+      <header className="sticky top-0 z-40 border-b border-[#B3B5B4]/30 bg-[#04185A] text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8 h-16">
           <div className="flex items-center gap-3">
             <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-white p-1">
@@ -260,7 +260,7 @@ export function AdminPortal() {
                 <span className="font-serif-display text-lg font-semibold">
                   Atharva Content Studio
                 </span>
-                <span className="rounded-full bg-[#B99665]/20 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#B99665]">
+                <span className="rounded-full bg-[#0098BB]/20 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#0098BB]">
                   Private Admin
                 </span>
               </div>
@@ -271,7 +271,7 @@ export function AdminPortal() {
             <Link
               href="/knowledge-centre"
               target="_blank"
-              className="inline-flex items-center gap-1.5 rounded-full border border-white/20 px-3.5 py-1.5 text-xs font-medium text-white hover:border-[#B99665] hover:text-[#B99665]"
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/20 px-3.5 py-1.5 text-xs font-medium text-white hover:border-[#0098BB] hover:text-[#0098BB]"
             >
               <span>View Public Site</span>
               <ExternalLink className="h-3.5 w-3.5" />
@@ -280,7 +280,7 @@ export function AdminPortal() {
               <button
                 type="button"
                 onClick={handleLogout}
-                className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#B99665]"
+                className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-[#0098BB]"
               >
                 <LogOut className="h-3.5 w-3.5" />
                 <span>Lock</span>
@@ -293,24 +293,24 @@ export function AdminPortal() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-10">
         {!authenticated ? (
           <div className="mx-auto mt-10 max-w-md rounded-3xl border border-[#B3B5B4]/40 bg-white p-8 shadow-xl">
-            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#162134] text-[#B99665]">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#04185A] text-[#0098BB]">
               <Lock className="h-5 w-5" />
             </div>
-            <h1 className="mt-5 font-serif-display text-3xl font-semibold text-[#162134]">
+            <h1 className="mt-5 font-serif-display text-3xl font-semibold text-[#04185A]">
               Content Admin Sign In
             </h1>
-            <p className="mt-2 text-sm text-[#162134]/70">
+            <p className="mt-2 text-sm text-[#04185A]/70">
               Private portal for managing Knowledge Centre articles across Direct Tax,
-              Indirect Tax, and Customs & International Trade Advisory.
+              Indirect Tax, and Customs and International Trade.
             </p>
-            <p className="mt-3 rounded-xl bg-[#F3F5F4] px-3.5 py-2.5 text-xs text-[#342F59]">
+            <p className="mt-3 rounded-xl bg-[#F3F5F4] px-3.5 py-2.5 text-xs text-[#006AA2]">
               Default passphrase: <code className="font-bold">atharva2026</code> (set{" "}
               <code>ADMIN_PASSPHRASE</code> in environment variables for production).
             </p>
 
             <form onSubmit={handleLogin} className="mt-5 space-y-4">
               <div>
-                <label className="block text-xs font-semibold uppercase tracking-wider text-[#162134]">
+                <label className="block text-xs font-semibold uppercase tracking-wider text-[#04185A]">
                   Admin Passphrase
                 </label>
                 <input
@@ -319,7 +319,7 @@ export function AdminPortal() {
                   value={passphrase}
                   onChange={(e) => setPassphrase(e.target.value)}
                   placeholder="Enter passphrase"
-                  className="mt-1.5 w-full rounded-xl border border-[#B3B5B4] px-4 py-2.5 text-sm outline-none focus:border-[#B99665]"
+                  className="mt-1.5 w-full rounded-xl border border-[#B3B5B4] px-4 py-2.5 text-sm outline-none focus:border-[#0098BB]"
                 />
               </div>
 
@@ -333,7 +333,7 @@ export function AdminPortal() {
               <button
                 type="submit"
                 disabled={verifying}
-                className="w-full rounded-full bg-[#162134] py-3 text-sm font-semibold text-white transition-colors hover:bg-[#B99665] disabled:opacity-60"
+                className="w-full rounded-full bg-[#04185A] py-3 text-sm font-semibold text-white transition-colors hover:bg-[#0098BB] disabled:opacity-60"
               >
                 {verifying ? "Verifying..." : "Open Content Studio"}
               </button>
@@ -343,15 +343,15 @@ export function AdminPortal() {
           <div className="space-y-8">
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
-                <h1 className="font-serif-display text-3xl font-semibold text-[#162134]">
+                <h1 className="font-serif-display text-3xl font-semibold text-[#04185A]">
                   Knowledge Centre Management
                 </h1>
-                <p className="mt-1 text-sm text-[#162134]/70">
+                <p className="mt-1 text-sm text-[#04185A]/70">
                   Upload custom cover images, publish new alerts, or remove outdated posts.
                 </p>
               </div>
-              <div className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-medium text-[#342F59] border border-[#B3B5B4]/40">
-                <ShieldCheck className="h-4 w-4 text-[#B99665]" />
+              <div className="flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-medium text-[#006AA2] border border-[#B3B5B4]/40">
+                <ShieldCheck className="h-4 w-4 text-[#0098BB]" />
                 <span>Private Admin Session Active</span>
               </div>
             </div>
@@ -377,17 +377,17 @@ export function AdminPortal() {
               {/* Add New Article Form */}
               <div className="lg:col-span-5 rounded-2xl border border-[#B3B5B4]/35 bg-white p-6 shadow-sm">
                 <div className="flex items-center gap-2.5 pb-4 border-b border-[#F3F5F4]">
-                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#B99665]/15 text-[#B99665]">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#0098BB]/15 text-[#0098BB]">
                     <Plus className="h-4 w-4" />
                   </div>
-                  <h2 className="font-serif-display text-xl font-semibold text-[#162134]">
+                  <h2 className="font-serif-display text-xl font-semibold text-[#04185A]">
                     Publish New Insight
                   </h2>
                 </div>
 
                 <form onSubmit={handlePublish} className="mt-5 space-y-4">
                   <div>
-                    <label className="block text-xs font-semibold text-[#162134]">
+                    <label className="block text-xs font-semibold text-[#04185A]">
                       Headline *
                     </label>
                     <input
@@ -396,19 +396,19 @@ export function AdminPortal() {
                       value={title}
                       onChange={(e) => setTitle(e.target.value)}
                       placeholder="e.g. Customs Valuation Updates for Related Parties"
-                      className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2.5 text-sm outline-none focus:border-[#B99665]"
+                      className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2.5 text-sm outline-none focus:border-[#0098BB]"
                     />
                   </div>
 
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     <div>
-                      <label className="block text-xs font-semibold text-[#162134]">
+                      <label className="block text-xs font-semibold text-[#04185A]">
                         Category *
                       </label>
                       <select
                         value={category}
                         onChange={(e) => setCategory(e.target.value as KnowledgeCategory)}
-                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 bg-white px-3 py-2.5 text-sm outline-none focus:border-[#B99665]"
+                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 bg-white px-3 py-2.5 text-sm outline-none focus:border-[#0098BB]"
                       >
                         {CATEGORY_OPTIONS.map((c) => (
                           <option key={c} value={c}>
@@ -419,13 +419,13 @@ export function AdminPortal() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-semibold text-[#162134]">
+                      <label className="block text-xs font-semibold text-[#04185A]">
                         Publication Tag
                       </label>
                       <select
                         value={tag}
                         onChange={(e) => setTag(e.target.value)}
-                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 bg-white px-3 py-2.5 text-sm outline-none focus:border-[#B99665]"
+                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 bg-white px-3 py-2.5 text-sm outline-none focus:border-[#0098BB]"
                       >
                         {TAG_OPTIONS.map((t) => (
                           <option key={t} value={t}>
@@ -438,25 +438,25 @@ export function AdminPortal() {
 
                   <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     <div>
-                      <label className="block text-xs font-semibold text-[#162134]">
+                      <label className="block text-xs font-semibold text-[#04185A]">
                         Author / Desk
                       </label>
                       <input
                         type="text"
                         value={author}
                         onChange={(e) => setAuthor(e.target.value)}
-                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#B99665]"
+                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#0098BB]"
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-semibold text-[#162134]">
+                      <label className="block text-xs font-semibold text-[#04185A]">
                         Publish Date
                       </label>
                       <input
                         type="date"
                         value={publishedAt}
                         onChange={(e) => setPublishedAt(e.target.value)}
-                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#B99665]"
+                        className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#0098BB]"
                       />
                     </div>
                   </div>
@@ -464,7 +464,7 @@ export function AdminPortal() {
                   {/* Cover Image Upload or Library Selection */}
                   <div className="rounded-xl border border-[#B3B5B4]/50 bg-[#F3F5F4]/60 p-3.5 space-y-3">
                     <div className="flex items-center justify-between">
-                      <label className="text-xs font-semibold text-[#162134]">
+                      <label className="text-xs font-semibold text-[#04185A]">
                         Cover Image *
                       </label>
                       <div className="inline-flex rounded-full bg-white p-0.5 border border-[#B3B5B4]/40 text-[11px]">
@@ -476,8 +476,8 @@ export function AdminPortal() {
                           }}
                           className={`rounded-full px-3 py-1 font-semibold transition-colors ${
                             imageMode === "upload"
-                              ? "bg-[#162134] text-white"
-                              : "text-[#162134]/70"
+                              ? "bg-[#04185A] text-white"
+                              : "text-[#04185A]/70"
                           }`}
                         >
                           Upload Image
@@ -490,8 +490,8 @@ export function AdminPortal() {
                           }}
                           className={`rounded-full px-3 py-1 font-semibold transition-colors ${
                             imageMode === "library"
-                              ? "bg-[#162134] text-white"
-                              : "text-[#162134]/70"
+                              ? "bg-[#04185A] text-white"
+                              : "text-[#04185A]/70"
                           }`}
                         >
                           Library
@@ -516,16 +516,16 @@ export function AdminPortal() {
                           type="button"
                           onClick={() => fileInputRef.current?.click()}
                           disabled={uploadingImage}
-                          className="flex w-full flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-[#B99665]/60 bg-white px-4 py-5 text-center transition-colors hover:border-[#162134] disabled:opacity-60"
+                          className="flex w-full flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-[#0098BB]/60 bg-white px-4 py-5 text-center transition-colors hover:border-[#04185A] disabled:opacity-60"
                         >
                           {uploadingImage ? (
-                            <span className="text-xs font-semibold text-[#B99665]">
+                            <span className="text-xs font-semibold text-[#0098BB]">
                               Uploading image...
                             </span>
                           ) : (
                             <>
-                              <Upload className="h-5 w-5 text-[#B99665]" />
-                              <span className="text-xs font-semibold text-[#162134]">
+                              <Upload className="h-5 w-5 text-[#0098BB]" />
+                              <span className="text-xs font-semibold text-[#04185A]">
                                 Click to upload JPG, PNG, or WebP (max 5 MB)
                               </span>
                             </>
@@ -540,7 +540,7 @@ export function AdminPortal() {
                       <select
                         value={image || IMAGE_PRESETS[0].value}
                         onChange={(e) => setImage(e.target.value)}
-                        className="w-full rounded-xl border border-[#B3B5B4]/70 bg-white px-3 py-2 text-sm outline-none focus:border-[#B99665]"
+                        className="w-full rounded-xl border border-[#B3B5B4]/70 bg-white px-3 py-2 text-sm outline-none focus:border-[#0098BB]"
                       >
                         {IMAGE_PRESETS.map((img) => (
                           <option key={img.value} value={img.value}>
@@ -551,21 +551,21 @@ export function AdminPortal() {
                     )}
 
                     {image && (
-                      <div className="relative overflow-hidden rounded-lg border border-[#B3B5B4]/40 bg-[#162134]">
+                      <div className="relative overflow-hidden rounded-lg border border-[#B3B5B4]/40 bg-[#04185A]">
                         <img
                           src={image}
                           alt="Selected cover preview"
                           className="h-32 w-full object-cover"
                         />
-                        <div className="flex items-center justify-between bg-[#162134]/90 px-3 py-1.5 text-[11px] text-white">
+                        <div className="flex items-center justify-between bg-[#04185A]/90 px-3 py-1.5 text-[11px] text-white">
                           <span className="inline-flex items-center gap-1.5 truncate">
-                            <ImagePlus className="h-3.5 w-3.5 text-[#B99665]" />
+                            <ImagePlus className="h-3.5 w-3.5 text-[#0098BB]" />
                             Cover ready
                           </span>
                           <button
                             type="button"
                             onClick={() => setImage("")}
-                            className="text-[#B99665] hover:underline"
+                            className="text-[#0098BB] hover:underline"
                           >
                             Clear
                           </button>
@@ -575,7 +575,7 @@ export function AdminPortal() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-[#162134]">
+                    <label className="block text-xs font-semibold text-[#04185A]">
                       Executive Summary *
                     </label>
                     <textarea
@@ -584,12 +584,12 @@ export function AdminPortal() {
                       value={summary}
                       onChange={(e) => setSummary(e.target.value)}
                       placeholder="1-2 sentence overview shown on cards..."
-                      className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#B99665]"
+                      className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#0098BB]"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-semibold text-[#162134]">
+                    <label className="block text-xs font-semibold text-[#04185A]">
                       Full Article Body *
                     </label>
                     <textarea
@@ -598,14 +598,14 @@ export function AdminPortal() {
                       value={content}
                       onChange={(e) => setContent(e.target.value)}
                       placeholder="Write the full insight or update. Separate paragraphs with blank lines."
-                      className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#B99665]"
+                      className="mt-1 w-full rounded-xl border border-[#B3B5B4]/70 px-3.5 py-2 text-sm outline-none focus:border-[#0098BB]"
                     />
                   </div>
 
                   <button
                     type="submit"
                     disabled={submitting || uploadingImage}
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#162134] py-3 text-sm font-semibold text-white transition-all hover:bg-[#B99665] disabled:opacity-60"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#04185A] py-3 text-sm font-semibold text-white transition-all hover:bg-[#0098BB] disabled:opacity-60"
                   >
                     <Plus className="h-4 w-4" />
                     <span>{submitting ? "Publishing..." : "Publish to Knowledge Centre"}</span>
@@ -617,8 +617,8 @@ export function AdminPortal() {
               <div className="lg:col-span-7 rounded-2xl border border-[#B3B5B4]/35 bg-white p-6 shadow-sm">
                 <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#F3F5F4]">
                   <div className="flex items-center gap-2.5">
-                    <BookOpen className="h-5 w-5 text-[#B99665]" />
-                    <h2 className="font-serif-display text-xl font-semibold text-[#162134]">
+                    <BookOpen className="h-5 w-5 text-[#0098BB]" />
+                    <h2 className="font-serif-display text-xl font-semibold text-[#04185A]">
                       Published Articles ({visibleArticles.length})
                     </h2>
                   </div>
@@ -626,7 +626,7 @@ export function AdminPortal() {
                   <select
                     value={filterCat}
                     onChange={(e) => setFilterCat(e.target.value)}
-                    className="rounded-full border border-[#B3B5B4]/70 bg-[#F3F5F4] px-3.5 py-1.5 text-xs font-semibold text-[#162134] outline-none"
+                    className="rounded-full border border-[#B3B5B4]/70 bg-[#F3F5F4] px-3.5 py-1.5 text-xs font-semibold text-[#04185A] outline-none"
                   >
                     <option value="All">All Categories</option>
                     {CATEGORY_OPTIONS.map((c) => (
@@ -638,11 +638,11 @@ export function AdminPortal() {
                 </div>
 
                 {loading ? (
-                  <div className="py-16 text-center text-sm text-[#162134]/60">
+                  <div className="py-16 text-center text-sm text-[#04185A]/60">
                     Loading Knowledge Centre entries...
                   </div>
                 ) : visibleArticles.length === 0 ? (
-                  <div className="py-16 text-center text-sm text-[#162134]/60">
+                  <div className="py-16 text-center text-sm text-[#04185A]/60">
                     No articles in this category yet. Use the form on the left to add one.
                   </div>
                 ) : (
@@ -650,27 +650,27 @@ export function AdminPortal() {
                     {visibleArticles.map((article) => (
                       <div
                         key={article.id}
-                        className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl border border-[#F3F5F4] bg-[#F3F5F4]/50 p-4 transition-colors hover:border-[#B99665]/50"
+                        className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl border border-[#F3F5F4] bg-[#F3F5F4]/50 p-4 transition-colors hover:border-[#0098BB]/50"
                       >
                         <div className="flex items-start gap-3.5">
                           <img
                             src={article.image}
                             alt={article.title}
-                            className="h-16 w-20 shrink-0 rounded-lg object-cover bg-[#162134]"
+                            className="h-16 w-20 shrink-0 rounded-lg object-cover bg-[#04185A]"
                           />
                           <div>
                             <div className="flex flex-wrap items-center gap-2">
-                              <span className="rounded-full bg-[#162134] px-2.5 py-0.5 text-[10px] font-semibold text-[#B99665]">
+                              <span className="rounded-full bg-[#04185A] px-2.5 py-0.5 text-[10px] font-semibold text-[#0098BB]">
                                 {article.category}
                               </span>
-                              <span className="text-[11px] text-[#162134]/60">
+                              <span className="text-[11px] text-[#04185A]/60">
                                 {article.publishedAt} • {article.tag}
                               </span>
                             </div>
-                            <h3 className="mt-1 font-semibold text-sm text-[#162134]">
+                            <h3 className="mt-1 font-semibold text-sm text-[#04185A]">
                               {article.title}
                             </h3>
-                            <p className="mt-0.5 line-clamp-1 text-xs text-[#162134]/70">
+                            <p className="mt-0.5 line-clamp-1 text-xs text-[#04185A]/70">
                               {article.summary}
                             </p>
                           </div>

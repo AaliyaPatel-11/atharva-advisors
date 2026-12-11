@@ -28,7 +28,7 @@ export default async function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between mb-10">
             <div className="max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#B99665]">
+              <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#0098BB]">
                 Knowledge Centre
               </p>
               <SplitTextReveal
@@ -36,17 +36,17 @@ export default async function HomePage() {
                 text="Insights, Tax Alerts & Trade Briefs"
                 mode="words"
                 staggerMs={55}
-                className="mt-2 font-serif-display text-3xl sm:text-5xl font-semibold text-[#162134]"
+                className="mt-2 font-serif-display text-3xl sm:text-5xl font-semibold text-[#04185A]"
               />
-              <p className="mt-3 text-sm sm:text-base text-[#162134]/75">
-                Explore analytical updates across Direct Tax, Indirect Tax, and Customs &
-                International Trade Advisory.
+              <p className="mt-3 text-sm sm:text-base text-[#04185A]/75">
+                Explore analytical updates across Direct Tax, Indirect Tax, and Customs &amp;
+                International Trade.
               </p>
             </div>
 
             <Link
               href="/knowledge-centre"
-              className="inline-flex items-center gap-2 rounded-full bg-[#162134] px-5 py-2.5 text-xs font-semibold text-white transition-all hover:bg-[#B99665]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#04185A] px-5 py-2.5 text-xs font-semibold text-white transition-all hover:bg-[#0098BB]"
             >
               <span>View Full Knowledge Centre</span>
               <ArrowUpRight className="h-4 w-4" />

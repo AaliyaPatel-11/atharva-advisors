@@ -4,7 +4,7 @@ import path from "path";
 export const KNOWLEDGE_CATEGORIES = [
   "Direct tax",
   "Indirect tax",
-  "Customs and International Trade Advisory",
+  "Customs and International Trade",
 ] as const;
 
 export type KnowledgeCategory = (typeof KNOWLEDGE_CATEGORIES)[number];

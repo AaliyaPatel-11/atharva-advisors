@@ -12,7 +12,7 @@ export const metadata = {
 export default function ServicesOverviewPage() {
   return (
     <div className="bg-white">
-      <section className="relative overflow-hidden bg-[#162134] py-20 text-white">
+      <section className="relative overflow-hidden bg-[#04185A] py-20 text-white">
         <img
           src="/images/global-strategy.jpg"
           alt="Atharva Advisors Services"
@@ -20,16 +20,16 @@ export default function ServicesOverviewPage() {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#162134] via-[#162134]/90 to-[#342F59]/85"
+          className="absolute inset-0 bg-gradient-to-r from-[#04185A] via-[#04185A]/90 to-[#006AA2]/85"
         />
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#B99665] hover:text-white mb-6"
+            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#0098BB] hover:text-white mb-6"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> Back to Home
           </Link>
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#B99665]">
+          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#0098BB]">
             Our Services
           </p>
           <SplitTextReveal
@@ -54,7 +54,7 @@ export default function ServicesOverviewPage() {
             className="grid grid-cols-1 gap-8 overflow-hidden rounded-3xl border border-[#B3B5B4]/35 bg-[#F3F5F4]/50 p-6 sm:p-10 lg:grid-cols-12 items-center"
           >
             <div className={`lg:col-span-5 ${idx % 2 === 1 ? "lg:order-2" : ""}`}>
-              <div className="overflow-hidden rounded-2xl bg-[#162134] shadow-lg">
+              <div className="overflow-hidden rounded-2xl bg-[#04185A] shadow-lg">
                 <img
                   src={svc.heroImage}
                   alt={svc.title}
@@ -64,19 +64,19 @@ export default function ServicesOverviewPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4">
-              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B99665]">
+              <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0098BB]">
                 Practice 0{idx + 1}
               </span>
-              <h2 className="font-serif-display text-3xl font-semibold text-[#162134]">
+              <h2 className="font-serif-display text-3xl font-semibold text-[#04185A]">
                 {svc.title}
               </h2>
-              <p className="text-sm sm:text-base leading-relaxed text-[#162134]/80">
+              <p className="text-sm sm:text-base leading-relaxed text-[#04185A]/80">
                 {svc.overview}
               </p>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 pt-2">
                 {svc.subServices.slice(0, 4).map((sub) => (
-                  <div key={sub.number} className="flex items-start gap-2 text-xs text-[#162134]">
-                    <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#B99665]" />
+                  <div key={sub.number} className="flex items-start gap-2 text-xs text-[#04185A]">
+                    <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#0098BB]" />
                     <span className="font-medium">{sub.title}</span>
                   </div>
                 ))}
@@ -84,7 +84,7 @@ export default function ServicesOverviewPage() {
               <div className="pt-3">
                 <Link
                   href={`/services/${svc.slug}`}
-                  className="inline-flex items-center gap-2 rounded-full bg-[#162134] px-6 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#B99665]"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#04185A] px-6 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#0098BB]"
                 >
                   <span>Explore {svc.shortTitle}</span>
                   <ArrowUpRight className="h-4 w-4" />

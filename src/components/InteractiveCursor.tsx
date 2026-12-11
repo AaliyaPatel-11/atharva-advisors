@@ -127,7 +127,7 @@ export function InteractiveCursor() {
           height: isLabel || isPointer ? "180px" : "120px",
           opacity: visible && !isText ? (isPointer || isLabel ? 0.22 : 0.1) : 0,
           background:
-            "radial-gradient(circle, rgba(185,150,101,0.55) 0%, rgba(52,47,89,0.18) 45%, transparent 72%)",
+            "radial-gradient(circle, rgba(0,152,187,0.55) 0%, rgba(0,106,162,0.18) 45%, transparent 72%)",
         }}
       />
 
@@ -141,18 +141,18 @@ export function InteractiveCursor() {
           width: isLabel ? "78px" : isPointer ? "46px" : "34px",
           height: isLabel ? "34px" : isPointer ? "46px" : "34px",
           backgroundColor: isLabel
-            ? "rgba(185, 150, 101, 0.94)"
+            ? "rgba(0, 152, 187, 0.94)"
             : isPointer
-              ? "rgba(185, 150, 101, 0.14)"
+              ? "rgba(0, 152, 187, 0.14)"
               : "transparent",
           border: isLabel
-            ? "1px solid #B99665"
+            ? "1px solid #0098BB"
             : isPointer
-              ? "1.5px solid #B99665"
-              : "1.5px solid rgba(185, 150, 101, 0.72)",
+              ? "1.5px solid #0098BB"
+              : "1.5px solid rgba(0, 152, 187, 0.72)",
           boxShadow: isLabel
-            ? "0 8px 24px rgba(22, 33, 52, 0.25)"
-            : "0 0 0 1px rgba(22, 33, 52, 0.08)",
+            ? "0 8px 24px rgba(4, 24, 90, 0.25)"
+            : "0 0 0 1px rgba(4, 24, 90, 0.08)",
           scale: pressed ? "0.84" : "1",
         }}
       >
@@ -172,7 +172,7 @@ export function InteractiveCursor() {
           opacity: visible && !isLabel && !isText ? 1 : 0,
           width: pressed ? "10px" : isPointer ? "5px" : "7px",
           height: pressed ? "10px" : isPointer ? "5px" : "7px",
-          backgroundColor: isPointer ? "#162134" : "#B99665",
+          backgroundColor: isPointer ? "#04185A" : "#0098BB",
           boxShadow: "0 0 0 1.5px rgba(255,255,255,0.8)",
         }}
       />

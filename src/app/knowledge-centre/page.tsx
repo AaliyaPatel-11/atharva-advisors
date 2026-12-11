@@ -17,7 +17,7 @@ export default async function KnowledgeCentrePage({
   return (
     <div className="bg-white">
       {/* Header Banner */}
-      <section className="relative overflow-hidden bg-[#162134] py-20 text-white">
+      <section className="relative overflow-hidden bg-[#04185A] py-20 text-white">
         <img
           src="/images/vector-globe.jpg"
           alt="Global Regulatory Insights"
@@ -25,17 +25,17 @@ export default async function KnowledgeCentrePage({
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-[#162134] via-[#162134]/90 to-[#342F59]/80"
+          className="absolute inset-0 bg-gradient-to-r from-[#04185A] via-[#04185A]/90 to-[#006AA2]/80"
         />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#B99665] hover:text-white mb-6"
+            className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#0098BB] hover:text-white mb-6"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> Back to Home
           </Link>
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#B99665]">
+          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#0098BB]">
             Insights & Regulatory Alerts
           </p>
           <SplitTextReveal
@@ -48,7 +48,7 @@ export default async function KnowledgeCentrePage({
           />
           <p className="mt-4 max-w-2xl text-sm sm:text-base leading-relaxed text-[#B3B5B4]">
             Curated tax alerts, technical briefs, and policy commentary across Direct Tax,
-            Indirect Tax, and Customs & International Trade Advisory.
+            Indirect Tax, and Customs and International Trade.
           </p>
         </div>
       </section>

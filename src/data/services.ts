@@ -1,6 +1,7 @@
 export interface ServiceSubItem {
   number: string;
   title: string;
+  intro?: string;
   points: string[];
 }
 
@@ -20,70 +21,62 @@ export const servicesData: ServicePractice[] = [
   {
     slug: "direct-tax",
     shortTitle: "Direct Tax & Regulatory",
-    title: "Direct Tax & Regulatory Advisory",
-    subtitle: "Strategic tax architecture designed for growth, transactions, and regulatory resilience.",
+    title: "Tax & Regulatory Services",
+    subtitle:
+      "Combining technical expertise, commercial insight, and strategic thinking to support growth, compliance, and risk mitigation.",
     heroImage: "/images/tax-planning.jpg",
     secondaryImage: "/images/global-strategy.jpg",
     overview:
-      "We treat direct tax and regulatory strategy as a core lever for business performance, deal economics, and capital efficiency. From corporate structuring and cross-border investments to founder advisory and litigation defence, our solutions are built to stand up to rigorous regulatory scrutiny.",
+      "At Atharva Advisors, we help businesses navigate an increasingly complex tax and regulatory landscape with confidence. Our approach combines technical expertise, commercial insight, and strategic thinking to deliver practical solutions that support business growth, ensure compliance, and mitigate risk.",
     highlights: [
-      "Domestic & Cross-Border Tax Structuring",
-      "M&A, Restructuring & Transaction Tax",
-      "Transfer Pricing & Regulatory (FEMA / Corporate Law)",
+      "Corporate Tax Advisory",
+      "Tax Compliance",
+      "Litigation Support",
     ],
     subServices: [
       {
         number: "01",
-        title: "Corporate Tax & Business Model Structuring",
+        title: "Corporate Tax Advisory",
+        intro:
+          "As tax regulations continue to evolve globally, businesses must ensure that their tax positions not only comply with applicable laws but also withstand regulatory and stakeholder scrutiny. We view tax strategy as an integral component of overall business strategy and work closely with clients to align their tax objectives with their commercial goals.",
         points: [
-          "Strategic advisory on domestic corporate taxation, holding structures, and tax-efficient cash repatriation.",
-          "Alignment of tax positions with evolving business models, digital commerce operations, and multi-entity group structures.",
-          "Evaluating tax incentives, deductions, and effective tax rate optimization across business verticals.",
+          "Strategic tax planning and structuring for multinational corporations, domestic enterprises, and high-net-worth individuals.",
+          "Advisory on business entry strategies, holding company structures, capitalization, and supply chain optimization.",
+          "Evaluation and implementation of tax incentives and benefits.",
+          "Cross-border cash repatriation strategies and exit/sale transaction structuring.",
+          "Advisory on inbound and outbound investments, including tax-efficient structuring, risk assessment, and compliance management.",
+          "Assistance in designing and implementing sustainable tax governance frameworks.",
         ],
       },
       {
         number: "02",
-        title: "M&A, Transaction & Restructuring Advisory",
+        title: "Tax Compliance",
+        intro:
+          "Modern tax compliance extends far beyond the filing of annual tax returns. Regulatory authorities increasingly require detailed disclosures, ongoing reporting, and robust documentation to support tax positions. Businesses must therefore adopt a proactive approach to compliance and risk management.",
         points: [
-          "End-to-end tax structuring for mergers, demergers, slump sales, acquisitions, and corporate reorganisations.",
-          "Buy-side and sell-side tax due diligence to identify historical exposures and protect deal valuations.",
-          "Capital gains advisory for promoters, institutional investors, and strategic acquirers on entry and exit structures.",
+          "Preparation, review, and filing of corporate income tax returns.",
+          "Review and enhancement of internal tax compliance processes and controls.",
+          "End-to-end outsourced tax compliance solutions.",
+          "Assistance with tax registrations and regulatory filings.",
+          "Obtaining Nil or Lower Withholding Tax Certificates and other tax authority approvals.",
+          "Preparation of tax certifications and related documentation.",
+          "Support in managing tax reporting and regulatory disclosure requirements.",
+          "Corporate tax litigation assistance, including representation before tax authorities and appellate forums.",
         ],
       },
       {
         number: "03",
-        title: "International Tax & Cross-Border Advisory",
+        title: "Litigation Support",
+        intro:
+          "Tax disputes and regulatory investigations require a strategic and well-coordinated response. Our litigation team provides comprehensive support throughout the dispute resolution process, helping clients effectively manage risks and defend their positions before various authorities and judicial forums.",
         points: [
-          "Advisory on Permanent Establishment (PE) exposure, withholding tax obligations, and Double Taxation Avoidance Agreements (DTAA) / MLI.",
-          "Outbound and inbound investment structuring, flip/reverse-flip evaluations, and cross-border financing.",
-          "Pillar Two / GloBE readiness assessments and multi-jurisdictional tax coordination.",
-        ],
-      },
-      {
-        number: "04",
-        title: "Transfer Pricing Advisory & Documentation",
-        points: [
-          "Designing defensible inter-company pricing policies across goods, services, intangibles, and financial transactions.",
-          "Benchmarking studies, Master File, Local File, and Country-by-Country Reporting (CbCR) compliance.",
-          "Advance Pricing Agreements (APAs) and representation before Transfer Pricing Officers (TPOs).",
-        ],
-      },
-      {
-        number: "05",
-        title: "Startup, Founder & Private Client Advisory",
-        points: [
-          "Cap-table and fundraising tax structuring, ESOP design, and investor readiness reviews for high-growth startups.",
-          "Succession planning, family office structuring, and promoter wealth governance.",
-          "Taxation of exits, buybacks, and cross-border founder mobility.",
-        ],
-      },
-      {
-        number: "06",
-        title: "Regulatory, FEMA & Tax Controversy Defence",
-        points: [
-          "Advisory on Foreign Exchange Management Act (FEMA) regulations, ODI/FDI compliance, and compounding applications.",
-          "Preparation of robust legal opinions, advance ruling strategies, and responses to scrutiny notices.",
-          "Representation before tax authorities, Dispute Resolution Panels (DRP), and appellate tribunals.",
+          "Representation before tax authorities, appellate authorities, tribunals, and courts.",
+          "Drafting and filing of replies, objections, appeals, and legal submissions.",
+          "Strategic assistance during tax audits, investigations, surveys, and summons proceedings.",
+          "Drafting of writ petitions, special applications, and Advance Ruling applications.",
+          "End-to-end management of multi-jurisdictional and PAN-India litigation matters.",
+          "Technology-enabled litigation tracking and document management solutions.",
+          "Risk assessment and dispute resolution strategies aimed at minimizing tax exposure and business disruption.",
         ],
       },
     ],
@@ -92,7 +85,8 @@ export const servicesData: ServicePractice[] = [
     slug: "goods-and-services-tax",
     shortTitle: "Goods & Services Tax (GST)",
     title: "Goods and Services Tax (GST) Advisory & Compliance",
-    subtitle: "Combining deep technical precision with practical business insights across the indirect tax lifecycle.",
+    subtitle:
+      "Combining deep technical precision with practical business insights across the indirect tax lifecycle.",
     heroImage: "/images/gst-analytics.jpg",
     secondaryImage: "/images/city-globe.jpg",
     overview:
@@ -178,8 +172,9 @@ export const servicesData: ServicePractice[] = [
   {
     slug: "customs-international-trade",
     shortTitle: "Customs & International Trade",
-    title: "Customs and International Trade Advisory",
-    subtitle: "Optimising duty costs, unlocking trade incentives, and streamlining cross-border supply chains.",
+    title: "Customs and International Trade",
+    subtitle:
+      "Optimising duty costs, unlocking trade incentives, and streamlining cross-border supply chains.",
     heroImage: "/images/customs-harbor.jpg",
     secondaryImage: "/images/customs-sea.jpg",
     overview:

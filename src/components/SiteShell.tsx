@@ -13,14 +13,14 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
 
   if (isAdminRoute) {
     return (
-      <div className="min-h-screen flex flex-col bg-[#F3F5F4] text-[#162134]">
+      <div className="min-h-screen flex flex-col bg-[#F3F5F4] text-[#04185A]">
         <main className="flex-1">{children}</main>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-white text-[#162134]">
+    <div className="min-h-screen flex flex-col bg-white text-[#04185A]">
       <InteractiveCursor />
       <Navbar />
       <main className="flex-1">{children}</main>

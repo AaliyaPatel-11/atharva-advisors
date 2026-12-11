@@ -26,7 +26,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="bg-white text-[#162134] antialiased">
+      <body className="bg-white text-[#04185A] antialiased">
         <SiteShell>{children}</SiteShell>
       </body>
     </html>
