@@ -1,17 +1,5 @@
 [
   {
-    "id": "trest1-mxe7ljdt",
-    "title": "Trest1",
-    "category": "Indirect tax",
-    "tag": "Tax Alert",
-    "author": "Atharva Advisory Practice",
-    "publishedAt": "2026-12-08",
-    "readTime": "2 min read",
-    "image": "/images/gst-analytics.jpg",
-    "summary": "test1 summary",
-    "content": "body"
-  },
-  {
     "id": "dt-cross-border-structuring-2026",
     "title": "Navigating Cross-Border Holding Structures & Reverse Flip Tax Considerations",
     "category": "Direct tax",
