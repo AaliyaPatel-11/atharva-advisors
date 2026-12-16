@@ -152,6 +152,13 @@ export function Navbar() {
           >
             Contact Us
           </Link>
+
+          <Link
+            href="/careers"
+            className="relative py-2 transition-colors hover:text-[#0098BB] after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-[#0098BB] after:transition-all hover:after:w-full"
+          >
+            Careers
+          </Link>
         </nav>
 
         {/* Desktop CTA */}
@@ -226,6 +233,13 @@ export function Navbar() {
               className="block py-1"
             >
               Contact Us
+            </Link>
+            <Link
+              href="/careers"
+              onClick={() => setMobileOpen(false)}
+              className="block py-1"
+            >
+              Careers
             </Link>
             <Link
               href="/#contact"

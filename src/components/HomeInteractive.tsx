@@ -133,112 +133,36 @@ export function HeroInteractive() {
         }}
       />
 
-      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
-          {/* Left Editorial Column */}
-          <div className="lg:col-span-7 space-y-6">
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-[#0098BB]/40 bg-white/5 px-4 py-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#0098BB]" />
-              <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0098BB]">
-                Atharva Advisors
-              </span>
-            </div>
+      <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-36">
+        <div className="max-w-3xl space-y-6">
+          <SplitTextReveal
+            as="h1"
+            text={siteConfig.tagline}
+            mode="words"
+            staggerMs={65}
+            immediate
+            className="font-serif-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] tracking-tight text-white"
+          />
 
-            <SplitTextReveal
-              as="h1"
-              text={siteConfig.tagline}
-              mode="words"
-              staggerMs={65}
-              immediate
-              className="font-serif-display text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.08] tracking-tight text-white"
-            />
+          <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#F3F5F4]/85">
+            {siteConfig.description}
+          </p>
 
-            <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#F3F5F4]/85">
-              {siteConfig.description}
-            </p>
-
-            <div className="flex flex-wrap items-center gap-4 pt-2">
-              <Link
-                href="/#services"
-                className="inline-flex items-center gap-2.5 rounded-full bg-[#0098BB] px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:bg-white hover:text-[#04185A]"
-              >
-                <span>Explore Services</span>
-                <ArrowRight className="h-4 w-4" />
-              </Link>
-              <Link
-                href="/knowledge-centre"
-                className="inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#0098BB] hover:text-[#0098BB]"
-              >
-                <span>Knowledge Centre</span>
-                <ArrowUpRight className="h-4 w-4" />
-              </Link>
-            </div>
-          </div>
-
-          {/* Right Interactive Focus Card */}
-          <div className="lg:col-span-5">
-            <div className="rounded-3xl border border-white/15 bg-[#04185A]/85 p-6 sm:p-8 shadow-2xl">
-              <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#0098BB]">
-                  Advisory Lens
-                </span>
-                <span className="text-xs text-[#B3B5B4]">Interactive Overview</span>
-              </div>
-
-              {/* Pillar Tabs */}
-              <div className="mt-5 grid grid-cols-3 gap-2 rounded-2xl bg-white/5 p-1.5">
-                {HERO_PILLARS.map((pillar, idx) => (
-                  <button
-                    key={pillar.key}
-                    type="button"
-                    onClick={() => setActivePillar(idx)}
-                    className={`rounded-xl py-2 text-xs font-semibold transition-all ${
-                      activePillar === idx
-                        ? "bg-[#0098BB] text-white shadow"
-                        : "text-[#B3B5B4] hover:text-white"
-                    }`}
-                  >
-                    {pillar.label}
-                  </button>
-                ))}
-              </div>
-
-              <div className="mt-6 min-h-[145px]">
-                <span className="inline-block rounded-full bg-[#006AA2] px-3 py-1 text-[11px] font-semibold text-[#0098BB]">
-                  {HERO_PILLARS[activePillar].metric}
-                </span>
-                <h2 className="mt-3 font-serif-display text-2xl font-semibold text-white">
-                  {HERO_PILLARS[activePillar].title}
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-[#B3B5B4]">
-                  {HERO_PILLARS[activePillar].desc}
-                </p>
-              </div>
-
-              <div className="mt-6 grid grid-cols-3 gap-3 border-t border-white/10 pt-5 text-center">
-                <Link
-                  href="/services/direct-tax"
-                  className="rounded-xl bg-white/5 p-2.5 transition-colors hover:bg-white/10"
-                >
-                  <div className="text-xs font-semibold text-[#0098BB]">Direct Tax</div>
-                  <div className="mt-0.5 text-[11px] text-[#B3B5B4]">6 Practices</div>
-                </Link>
-                <Link
-                  href="/services/goods-and-services-tax"
-                  className="rounded-xl bg-white/5 p-2.5 transition-colors hover:bg-white/10"
-                >
-                  <div className="text-xs font-semibold text-[#0098BB]">GST</div>
-                  <div className="mt-0.5 text-[11px] text-[#B3B5B4]">7 Practices</div>
-                </Link>
-                <Link
-                  href="/services/customs-international-trade"
-                  className="rounded-xl bg-white/5 p-2.5 transition-colors hover:bg-white/10"
-                >
-                  <div className="text-xs font-semibold text-[#0098BB]">Customs</div>
-                  <div className="mt-0.5 text-[11px] text-[#B3B5B4]">9 Practices</div>
-                </Link>
-              </div>
-            </div>
+          <div className="flex flex-wrap items-center gap-4 pt-2">
+            <Link
+              href="/#services"
+              className="inline-flex items-center gap-2.5 rounded-full bg-[#0098BB] px-7 py-3.5 text-sm font-semibold text-white shadow-lg transition-all duration-300 hover:bg-white hover:text-[#04185A]"
+            >
+              <span>Explore Services</span>
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+            <Link
+              href="/knowledge-centre"
+              className="inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/5 px-7 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:border-[#0098BB] hover:text-[#0098BB]"
+            >
+              <span>Knowledge Centre</span>
+              <ArrowUpRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </div>
@@ -408,15 +332,6 @@ export function ServicesInteractiveSection() {
                     }`}
                   >
                     0{idx + 1} / Practice
-                  </span>
-                  <span
-                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
-                      active
-                        ? "bg-[#0098BB]/20 text-[#0098BB]"
-                        : "bg-white text-[#04185A]/70"
-                    }`}
-                  >
-                    {svc.subServices.length} Modules
                   </span>
                 </div>
 

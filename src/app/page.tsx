@@ -2,7 +2,6 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { readKnowledgeArticles } from "@/lib/knowledge";
 import {
-  AboutInteractiveSection,
   HeroInteractive,
   ServicesInteractiveSection,
 } from "@/components/HomeInteractive";
@@ -18,8 +17,6 @@ export default async function HomePage() {
   return (
     <>
       <HeroInteractive />
-
-      <AboutInteractiveSection />
 
       <ServicesInteractiveSection />
 

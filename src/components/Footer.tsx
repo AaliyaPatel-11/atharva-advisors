@@ -23,11 +23,11 @@ export function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 pb-12 border-b border-white/10">
           {/* Brand Column */}
           <div className="lg:col-span-4 space-y-5">
-            <Link href="/" className="inline-flex items-center">
+            <Link href="/" className="inline-flex items-center rounded-xl bg-white px-3.5 py-2 shadow-sm">
               <img
-                src="/images/logo-main-light.png"
+                src="/images/logo-main.png"
                 alt="Atharva Advisors Private Limited"
-                className="h-11 w-auto object-contain"
+                className="h-10 w-auto object-contain"
               />
             </Link>
 

@@ -9,8 +9,8 @@
   --white: #FFFFFF;
   --light-grey: #F3F5F4;
   --grey: #B3B5B4;
-  --font-serif: "Cormorant Garamond", Georgia, serif;
-  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: Calibri, "Segoe UI", Candara, Arial, sans-serif;
+  --font-sans: Calibri, "Segoe UI", Candara, Arial, sans-serif;
 }
 
 html {
