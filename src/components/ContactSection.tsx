@@ -9,11 +9,31 @@ export function ContactSection() {
   const [email, setEmail] = useState("");
   const [service, setService] = useState("Direct Tax & Regulatory");
   const [message, setMessage] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setError("");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ name, email, service, message }),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setError(data.error || "Could not send inquiry. Please try again.");
+      } else {
+        setSubmitted(true);
+      }
+    } catch {
+      setError("Network error while sending inquiry.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -185,12 +205,19 @@ export function ContactSection() {
                     />
                   </div>
 
+                  {error && (
+                    <p className="rounded-xl bg-red-50 px-4 py-2.5 text-xs text-red-700">
+                      {error}
+                    </p>
+                  )}
+
                   <button
                     type="submit"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#04185A] py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#0098BB] hover:shadow-lg"
+                    disabled={submitting}
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#04185A] py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#0098BB] hover:shadow-lg disabled:opacity-60"
                   >
                     <Send className="h-4 w-4" />
-                    <span>Submit Inquiry</span>
+                    <span>{submitting ? "Sending..." : "Submit Inquiry"}</span>
                   </button>
                 </form>
               )}

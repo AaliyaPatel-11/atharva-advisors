@@ -43,13 +43,45 @@ export default function CareersPage() {
   const [domain, setDomain] = useState<string>(DOMAIN_OPTIONS[0]);
   const [experience, setExperience] = useState("");
   const [linkedinUrl, setLinkedinUrl] = useState("");
+  const [resumeFile, setResumeFile] = useState<File | null>(null);
   const [resumeName, setResumeName] = useState("");
   const [note, setNote] = useState("");
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setError("");
+    try {
+      const formData = new FormData();
+      formData.append("fullName", fullName);
+      formData.append("email", email);
+      formData.append("phone", phone);
+      formData.append("domain", domain);
+      formData.append("experience", experience);
+      formData.append("linkedinUrl", linkedinUrl);
+      formData.append("note", note);
+      if (resumeFile) {
+        formData.append("resume", resumeFile);
+      }
+
+      const res = await fetch("/api/careers", {
+        method: "POST",
+        body: formData,
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        setError(data.error || "Could not submit application. Please try again.");
+      } else {
+        setSubmitted(true);
+      }
+    } catch {
+      setError("Network error while submitting application.");
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -257,7 +289,11 @@ export default function CareersPage() {
                   type="file"
                   required
                   accept=".pdf,.doc,.docx"
-                  onChange={(e) => setResumeName(e.target.files?.[0]?.name || "")}
+                  onChange={(e) => {
+                    const file = e.target.files?.[0] || null;
+                    setResumeFile(file);
+                    setResumeName(file?.name || "");
+                  }}
                   className="mt-1.5 block w-full rounded-xl border border-[#B3B5B4]/60 bg-[#F3F5F4]/60 px-4 py-2.5 text-sm text-[#04185A] file:mr-4 file:rounded-full file:border-0 file:bg-[#04185A] file:px-4 file:py-1.5 file:text-xs file:font-semibold file:text-white hover:file:bg-[#0098BB]"
                 />
                 {resumeName && (
@@ -278,12 +314,19 @@ export default function CareersPage() {
                 />
               </div>
 
+              {error && (
+                <p className="rounded-xl bg-red-50 px-4 py-2.5 text-xs text-red-700">
+                  {error}
+                </p>
+              )}
+
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#04185A] py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#0098BB] hover:shadow-lg"
+                disabled={submitting}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#04185A] py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-[#0098BB] hover:shadow-lg disabled:opacity-60"
               >
                 <Send className="h-4 w-4" />
-                <span>Submit Application</span>
+                <span>{submitting ? "Submitting..." : "Submit Application"}</span>
               </button>
             </form>
           )}
