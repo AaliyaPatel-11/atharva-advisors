@@ -84,11 +84,6 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
-              <li>
-                <Link href="/#about" className="transition-colors hover:text-white">
-                  About Atharva Advisors
-                </Link>
-              </li>
             </ul>
           </div>
 

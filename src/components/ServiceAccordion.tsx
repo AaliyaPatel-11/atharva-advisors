@@ -49,17 +49,17 @@ export function ServiceAccordion({ items }: { items: ServiceSubItem[] }) {
             {isOpen && (
               <div className="border-t border-[#F3F5F4] px-5 pb-5 pt-4 sm:px-6 sm:pl-[4.75rem]">
                 {item.intro && (
-                  <p className="mb-3.5 text-sm leading-relaxed text-[#04185A]/80">
+                  <p className="mb-3.5 text-base leading-relaxed text-[#04185A]/85">
                     {item.intro}
                   </p>
                 )}
-                <ul className="space-y-2.5">
+                <ul className="space-y-3">
                   {item.points.map((point, pIdx) => (
                     <li
                       key={pIdx}
-                      className="flex items-start gap-2.5 text-sm leading-relaxed text-[#04185A]/80"
+                      className="flex items-start gap-2.5 text-base leading-relaxed text-[#04185A]/85"
                     >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0098BB]" />
+                      <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-[#0098BB]" />
                       <span>{point}</span>
                     </li>
                   ))}

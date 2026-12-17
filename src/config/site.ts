@@ -14,7 +14,7 @@ export const siteConfig = {
   // Update LinkedIn and Instagram URLs here when your social pages are live
   socials: {
     linkedin: "https://www.linkedin.com/company/atharva-advisors-placeholder",
-    instagram: "https://www.instagram.com/atharvaadvisors.placeholder",
+    instagram: "https://www.instagram.com/atharva.advisors/",
   },
   contact: {
     email: "hello@atharvaadvisors.com",
